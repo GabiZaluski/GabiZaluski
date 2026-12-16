@@ -3,7 +3,7 @@
 </p>
 
 
-## Residência em IA | Estágio TRF | Co-criador da Kortte 
+## Residência em IA | Estágio Justica Federal | Co-criador da Kortte 
 
 
 ### Currently
